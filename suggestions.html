@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Suggestions | Let Them Live</title>
+    <link rel="stylesheet" href="k.style.css">
+</head>
+
+<body>
+
+<div class="suggestions-wrapper mono">
+
+    <!-- LEFT : FORM -->
+    <div class="suggestions-left">
+
+        <h2 class="section-title mono-title">
+            SUGGESTIONS / COMPLAINTS / COMPLIMENTS
+        </h2>
+
+        <!-- IMPORTANT FIXES HERE -->
+        <form class="suggestions-form" action="/submit" method="POST">
+
+            <input type="text" name="name" placeholder="Enter Name" required>
+
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <input type="tel" name="phone" placeholder="Enter Phone" required>
+
+            <input type="text" name="address" placeholder="Enter Address">
+
+            <textarea name="message" placeholder="Enter Message" required></textarea>
+
+            <button type="submit" class="mono-btn">
+                Submit
+            </button>
+
+        </form>
+
+        <br>
+
+        <button class="continue-btn" onclick="goHome()">
+            Back to Home
+        </button>
+
+    </div>
+
+    <!-- RIGHT : INFO -->
+    <div class="suggestions-right"></div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

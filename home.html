@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | Let Them Live</title>
+    <link rel="stylesheet" href="k.style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<div class="home-container">
+
+    <h1 class="home-title">LET THEM LIVE</h1>
+
+    <div class="home-grid">
+
+        <!-- Contact -->
+        <div class="home-card" onclick="goToContact()">
+            <h2>Contact</h2>
+            <p>Reach out to us for help, support, or collaboration.</p>
+        </div>
+
+        <!-- Complaint -->
+        <div class="home-card" onclick="goToLogin()">
+            <h2>Complaint</h2>
+            <p>Report injured or distressed animals.</p>
+        </div>
+
+        <!-- Data -->
+        <div class="home-card" onclick="openDataGallery()">
+            <h2>Data</h2>
+            <p>View reports, statistics, and rescue records.</p>
+        </div>
+
+        <!-- Suggestions -->
+        <div class="home-card" onclick="goToSuggestions()">
+            <h2>Suggestions</h2>
+            <p>Share ideas and feedback to improve animal welfare.</p>
+        </div>
+
+        <!-- Projects -->
+        <div class="home-card" onclick="goToProjects()">
+            <h2>Projects</h2>
+            <p>Explore rescue, awareness, and medical aid initiatives.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- DATA GALLERY MODAL -->
+<div id="dataModal" class="data-modal">
+    <span class="close-modal" onclick="closeDataGallery()">×</span>
+
+    <br>
+<button class="continue-btn" onclick="goHome()">
+    Back to Home
+</button>
+
+
+    <div class="data-gallery">
+        <img src="pita1.jpg" alt="Awareness campaign">
+        <img src="pita2.jpeg" alt="Animal protest">
+        <img src="pita3.webp" alt="Animal rights">
+        <img src="pita4.jpg" alt="Save animals">
+        <img src="pita5.jpg" alt="PETA India protest">
+        <img src="pita6.jpg" alt="Stop animal cruelty">
+    </div>
+</div>
+
+
+</body>
+</html>

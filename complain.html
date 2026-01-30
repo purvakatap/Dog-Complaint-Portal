@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Complaint | Let Them Live</title>
+    <link rel="stylesheet" href="k.style.css">
+</head>
+
+<body>
+
+<div class="contact-page">
+
+    <div class="contact-card complaint-card">
+
+        <h1>Animal Complaint Form</h1>
+
+        <!-- COMPLAINT FORM -->
+        <form
+  class="complaint-form"
+  id="complaintForm"
+  enctype="multipart/form-data"
+>
+
+
+            <!-- ISSUE TYPE -->
+            <label>Issue Type</label>
+            <div class="complaint-options">
+                <label>
+                    <input type="radio" name="issue" value="Vaccination" required>
+                    Vaccination
+                </label>
+
+                <label>
+                    <input type="radio" name="issue" value="Infection">
+                    Infection
+                </label>
+
+                <label>
+                    <input type="radio" name="issue" value="Wound">
+                    Wound
+                </label>
+
+                <label>
+                    <input type="radio" name="issue" value="Fracture">
+                    Fracture
+                </label>
+
+                <label>
+                    <input type="radio" name="issue" value="Causing problems">
+                    Causing problems
+                </label>
+
+                <label>
+                    <input type="radio" name="issue" value="Others">
+                    Others
+                </label>
+            </div>
+
+            <!-- DESCRIPTION -->
+            <label>Description</label>
+            <textarea
+                name="description"
+                placeholder="Describe the situation in detail..."
+                required
+            ></textarea>
+
+            <!-- MEDIA UPLOAD -->
+            <label>Upload Image or Video</label>
+            <input
+                type="file"
+                id="mediaUpload"
+                name="media"
+                accept="image/*,video/*"
+                required
+            >
+
+            <p>Maximum file size allowed: <strong>25 MB</strong></p>
+
+            <!-- BUTTONS -->
+            <button type="submit" class="continue-btn">
+                Submit Complaint
+            </button>
+
+            <button
+                type="button"
+                class="continue-btn"
+                onclick="goHome()"
+            >
+                Back to Home
+            </button>
+            <p style="color:#ffcccc;font-size:13px;">
+  ⚠️ Please upload only clear images or videos of the dog related to the issue.
+  Wrong uploads will be rejected.
+</p>
+
+<p style="font-size:12px;color:#ccc;">
+  Allowed formats: JPG, PNG, WEBP, MP4, WEBM, OGG
+</p>
+
+
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- SCRIPT -->
+<script src="js/script.js"></script>
+</body>
+</html>

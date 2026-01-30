@@ -1,0 +1,434 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+/* OVERLAY */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(91, 84, 91, 0.65);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.overlay h1 {
+    color: #efd3e8;
+    font-size: 72px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.overlay button {
+    padding: 14px 45px;
+    font-size: 16px;
+    background: transparent;
+    border: 2px solid #c69ac1;
+    color: #efd3e8;
+    cursor: pointer;
+}
+
+.overlay button:hover {
+    background: #fff;
+    color: #1c1a1d;
+}
+
+/* LOGIN FORM */
+.login-form {
+    background: rgba(103, 94, 105, 0.75);
+    padding: 40px;
+    width: 320px;
+    border: 1px solid #b395c1;
+    border-radius: 40px;
+}
+
+.login-form h2 {
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: transparent;
+    border: 1px solid #c2bbc4;
+    color: #fff;
+    border-radius: 30px;
+}
+
+.login-form input::placeholder {
+    color: #ccc;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    background: #fff;
+    color: #6c566b;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* HOME PAGE */
+.home-container {
+    min-height: 100vh;
+    background: #1c1a1d;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.home-title {
+    font-size: 60px;
+    letter-spacing: 5px;
+    margin-bottom: 50px;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 40px;
+}
+
+.home-card {
+    border: 1px solid #b395c1;
+    padding: 25px;
+    background: rgba(103, 94, 105, 0.35);
+    border-radius: 20px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.home-card:hover {
+    transform: translateY(-6px);
+    background: rgba(103, 94, 105, 0.55);
+}
+
+.home-card h2 {
+    margin-bottom: 10px;
+    color: #e6d9ea;
+}
+
+.continue-btn {
+    padding: 14px 45px;
+    font-size: 16px;
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    cursor: pointer;
+}
+
+.continue-btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* CONTACT PAGE */
+.contact-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1c1a1d, #2a2530);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.contact-card {
+    background: rgba(103, 94, 105, 0.55);
+    border: 1px solid #b395c1;
+    border-radius: 24px;
+    padding: 40px 50px;
+    max-width: 520px;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+}
+
+.contact-card h1 {
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.address {
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.contact-info a {
+    color: #e6d9ea;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* COMPLAINT FORM */
+.complaint-card {
+    max-width: 600px;
+}
+
+.complaint-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.complaint-form label {
+    font-weight: bold;
+    color: #e6d9ea;
+}
+
+.complaint-options {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.complaint-form textarea {
+    min-height: 120px;
+    padding: 10px;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid #b395c1;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.complaint-form input[type="file"] {
+    color: #ddd;
+}
+
+/* DATA MODAL */
+.data-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 999;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.close-modal {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* IMAGE GALLERY */
+.data-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 80px auto;
+}
+
+.data-gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px solid #908696;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.data-gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(193, 191, 194, 0.7);
+}
+
+/* DOG PAW CURSOR */
+body {
+    cursor: url("paw.png") 12 12, auto;
+}
+
+button,
+a,
+.home-card {
+    cursor: url("paw.png") 12 12, pointer;
+}
+/* SUGGESTIONS PAGE */
+.complaint-form input,
+.complaint-form textarea {
+    width: 100%;
+    padding: 14px;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid #b395c1;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.complaint-form input::placeholder,
+.complaint-form textarea::placeholder {
+    color: #ccc;
+}
+
+.complaint-form button {
+    margin-top: 10px;
+}
+
+.upload-label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.file-note {
+    font-size: 13px;
+    color: #555;
+    margin-top: 5px;
+}
+
+/* =========================
+   MONOCHROME SUGGESTIONS PAGE
+========================= */
+
+.suggestions-wrapper.mono {
+    display: flex;
+    gap: 40px;
+    padding: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.mono-title {
+    color: #b28ab6;
+    border-bottom: 1px solid #6e4f68;
+    padding-bottom: 6px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.suggestions-form input,
+.suggestions-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #6f5050;
+    background: #7e557b;
+    color: #6c4e68;
+    border-radius: 20px;
+}
+
+.suggestions-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.mono-btn {
+    background: #daa5da;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer; 
+    border-radius: 1.3cap;
+}
+
+.mono-btn:hover {
+    background: #ce7fc6;
+}
+
+.mono-card {
+    border: 2px solid #f9ecec;
+    padding: 12px;
+    text-align: center;
+}
+
+.mono-card img {
+    width: 100%;
+    filter: grayscale(100%);
+}
+/* ===============================
+   DARK THEME FOR SUGGESTIONS PAGE
+   (MATCH HOME THEME)
+================================ */
+
+body {
+    background: radial-gradient(circle at top, #1f1e1f, #212021);
+    color: #c47272;
+}
+
+/* Centered page wrapper */
+.contact-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card on dark background */
+.contact-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(234, 227, 227, 0.25);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    color: #ffffff;
+}
+
+/* Headings */
+.contact-card h1 {
+    color: #ffffff;
+    letter-spacing: px;
+}
+
+/* Inputs & textarea */
+.complaint-form input,
+.complaint-form textarea {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #ffffff;
+}
+
+.complaint-form input::placeholder,
+.complaint-form textarea::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+/* Buttons */
+.continue-btn {
+    background: #704763;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 1.3cap;
+}
+
+.continue-btn:hover {
+    background: #2a2a30;
+}
+
